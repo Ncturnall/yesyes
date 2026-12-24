@@ -577,20 +577,21 @@ static void fxSakura(P g,float t,float a){
 #include "fx2.h"
 #include "fx3.h"
 #include "fx4.h"
+#include "fx5.h"
 typedef void(*FxFn)(P,float,float);
-static const int NFX=38,NKLASIK=24,NFUTUR=32,IANGEL=14; // 24..31 finisher, 32..37 futuristik
+static const int NFX=39,NKLASIK=24,NFUTUR=32,IANGEL=14; // 24..31 finisher, 32..38 futuristik
 static const FxFn FX[NFX]={fxLaser,fxChains,fxPyramid,fxCube,fxSpirit,fxEclipse,fxGem,fxBlades,fxDragon,fxPhoenix,fxStorm,fxSakura,
   fxGhostPull,fxRope,fxAngel,fxReaper,fxHands,fxPortal,fxUfo,fxGrave,fxMeteor,fxTornado,fxIce,fxFireworks,
   fxWhale,fxForge,fxHourglass,fxPuppet,fxTrain,fxOrbital,fxLotus,fxOrigami,
-  fxMecha,fxSingularity,fxDecompile,fxDrones,fxSlash,fxWarp};
+  fxMecha,fxSingularity,fxDecompile,fxDrones,fxSlash,fxWarp,fxFiringSquad};
 static const char*NAMES[NFX]={"Laser Neon","Rantai Api","Piramida Emas","Kubus Neon","Arwah","Gerhana","Permata","Mahkota Pedang","Naga Giok","Phoenix","Badai Petir","Badai Sakura",
   "Tarikan Hantu","Jerat Tali","Cabut Nyawa","Malaikat Maut","Tangan Neraka","Portal Void","Diculik UFO","Batu Nisan","Meteor","Tornado","Beku Es","Kembang Api",
   "Paus Langit","Palu Penempa","Jam Pasir","Sang Dalang","Kereta Arwah","Serangan Orbit","Teratai Kristal","Bangau Kertas",
-  "Mecha Algojo","Singularitas","Dekompilasi","Kawanan Drone","Tebasan Neon","Gerbang Warp"};
+  "Mecha Algojo","Singularitas","Dekompilasi","Kawanan Drone","Tebasan Neon","Gerbang Warp","Regu Eksekusi"};
 static const U TINT[NFX]={0xF060FF,0xFF5020,0xFFC030,0x50A0FF,0xB070FF,0x8040F0,0x30E070,0xFF3848,0x50F040,0xFF8020,0x60B0FF,0xFF80C0,
   0x80FFD0,0xE0B060,0xFFE060,0xB050FF,0xFF4020,0x9040FF,0x60FFB0,0xA0C0D8,0xFF7020,0xB0E0F0,0x80D8FF,0xFFD040,
   0x40C0FF,0xFF8020,0xFFD060,0xFF4060,0x40FFB0,0x40D0FF,0xD080FF,0xFF90B0,
-  0xFF7030,0xC060FF,0x30FFB0,0x40C0FF,0xFF3080,0x60B0FF};
+  0xFF7030,0xC060FF,0x30FFB0,0x40C0FF,0xFF3080,0x60B0FF,0xFF9040};
 
 // ---- efek senjata. h = tangan, tip = ujung laras
 static const int NWFX=12;
